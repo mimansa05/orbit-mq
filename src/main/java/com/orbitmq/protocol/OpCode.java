@@ -4,7 +4,9 @@ public enum OpCode {
     PRODUCE((byte) 0),
     FETCH((byte) 1),
     CREATE_TOPIC((byte) 2),
-    ACK((byte) 3);
+    ACK((byte) 3),
+    FETCH_FOR_GROUP((byte) 4),
+    COMMIT_OFFSET((byte) 5);
 
     public final byte code;
     OpCode(byte code) { this.code = code; }
